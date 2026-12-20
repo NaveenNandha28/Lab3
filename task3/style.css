@@ -1,0 +1,94 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: #f5f5f5;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+h2 {
+    color: #34495e;
+    margin-top: 30px;
+}
+
+/* Three Adjacent Divs */
+.container {
+    margin: 20px 0;
+}
+
+.box {
+    display: inline-block;
+    width: 150px;
+    padding: 25px;
+    margin: 10px;
+    text-align: center;
+    border: 3px solid;
+    border-radius: 10px;
+}
+
+.box1 {
+    border-color: red;
+    background-color: #ffe5e5;
+}
+
+.box2 {
+    border-color: blue;
+    background-color: #e5eaff;
+}
+
+.box3 {
+    border-color: green;
+    background-color: #e5ffe5;
+}
+
+/* Display: Block */
+.block {
+    display: block;
+    background-color: lightblue;
+    padding: 15px;
+    margin: 10px 0;
+    border: 2px solid blue;
+}
+
+/* Display: Inline */
+.inline {
+    display: inline;
+    background-color: lightyellow;
+    border: 2px solid orange;
+    padding: 10px;
+}
+
+/* Display: Inline-block */
+.inline-block {
+    display: inline-block;
+    width: 150px;
+    background-color: lightgreen;
+    border: 2px solid green;
+    padding: 15px;
+    margin: 10px;
+    text-align: center;
+}
+
+/* Content-box */
+.content-box {
+    box-sizing: content-box;
+    width: 200px;
+    padding: 20px;
+    border: 5px solid red;
+    margin: 10px 0;
+    background-color: #ffe5e5;
+}
+
+/* Border-box */
+.border-box {
+    box-sizing: border-box;
+    width: 200px;
+    padding: 20px;
+    border: 5px solid blue;
+    margin: 10px 0;
+    background-color: #e5eaff;
+}

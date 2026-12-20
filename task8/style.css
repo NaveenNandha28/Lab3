@@ -1,0 +1,94 @@
+
+/* General styling */
+body {
+    margin: 0;
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Section */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+}
+
+/* Font family */
+.family {
+    font-family: Arial, sans-serif;
+}
+
+/* Font size */
+.size {
+    font-size: 24px;
+}
+
+/* Font weight */
+.weight {
+    font-weight: bold;
+}
+
+/* Font style */
+.style {
+    font-style: italic;
+}
+
+/* Text alignment */
+.left {
+    text-align: left;
+}
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+
+/* Text decoration */
+.underline {
+    text-decoration: underline;
+}
+
+/* Text transformation */
+.uppercase {
+    text-transform: uppercase;
+}
+
+.capitalize {
+    text-transform: capitalize;
+}
+
+/* Letter spacing */
+.letter {
+    letter-spacing: 5px;
+}
+
+/* Word spacing */
+.word {
+    word-spacing: 10px;
+}
+
+/* Google font */
+.google {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
